@@ -1,6 +1,23 @@
 {
   "version": 1,
-  "lastCommit": null,
-  "generatedAt": null,
-  "entries": {}
+  "lastCommit": "eb511d418bd53d063b94cdb6fead174cfe5b14fd",
+  "generatedAt": "2026-12-13T21:32:13.763Z",
+  "entries": {
+    "entries/2022-10-making-it-feel-good.md": {
+      "sha": "38c9ead360f53af54a3aae5bee8eaf0b9e6d9b5c58add3af16202e90ab3f6757",
+      "locked": false
+    },
+    "entries/2022-10-waves-and-a-path-i-deleted.md": {
+      "sha": "59399b0ac9b952c0d83f90c0cee07cb26d9e9fd347aee2e68b51b1d17f6990d1",
+      "locked": false
+    },
+    "entries/2022-11-menus-waves-and-pickups.md": {
+      "sha": "4bacce647962ed46cede58570c42d222a965c67472f46d8d26dd502e6ccbaaa0",
+      "locked": false
+    },
+    "entries/2022-11-the-missile-that-chose-wrong.md": {
+      "sha": "b87878f174944ecee184cce592977e1ac71e9e2d89660f2313039d53e4292a59",
+      "locked": false
+    }
+  }
 }
