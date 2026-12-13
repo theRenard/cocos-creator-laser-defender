@@ -3,7 +3,7 @@ title: "The missile that chose wrong"
 date: 2023-01-09
 summary: "Homing missiles that first aim at the wrong target, a few fixes, a README with the full syllabus, and a tidy-up of names."
 tags: ["project"]
-status: "draft"
+status: "published"
 period:
   from: 2022-11-03
   to: 2023-01-09

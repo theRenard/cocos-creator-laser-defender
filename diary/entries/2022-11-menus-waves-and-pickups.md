@@ -3,7 +3,7 @@ title: "Menus, more waves and pickups"
 date: 2022-11-02
 summary: "Main menu, game over, music toggle, a pile of new waves and enemies, and power-ups that refill your health."
 tags: ["project"]
-status: "draft"
+status: "published"
 period:
   from: 2022-11-01
   to: 2022-11-02

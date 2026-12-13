@@ -3,7 +3,7 @@ title: "Making it feel good"
 date: 2022-11-01
 summary: "Screen shake, particles, a scrolling starfield, a retro font and a gamepad: the game starts to feel like a game."
 tags: ["project"]
-status: "draft"
+status: "published"
 period:
   from: 2022-10-29
   to: 2022-11-01

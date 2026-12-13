@@ -4,20 +4,16 @@
   "generatedAt": "2026-12-13T21:32:13.763Z",
   "entries": {
     "entries/2022-10-making-it-feel-good.md": {
-      "sha": "38c9ead360f53af54a3aae5bee8eaf0b9e6d9b5c58add3af16202e90ab3f6757",
-      "locked": false
+      "sha256": "32e2c361ce6b98e7be35f78a1584ae20e5f15995cee17b4122dbb125f9e252df"
     },
     "entries/2022-10-waves-and-a-path-i-deleted.md": {
-      "sha": "59399b0ac9b952c0d83f90c0cee07cb26d9e9fd347aee2e68b51b1d17f6990d1",
-      "locked": false
+      "sha256": "7d9fe8a3c428017a38db89b2c0e40ffb36e34e9ec1444434b65a2644b91f71c3"
     },
     "entries/2022-11-menus-waves-and-pickups.md": {
-      "sha": "4bacce647962ed46cede58570c42d222a965c67472f46d8d26dd502e6ccbaaa0",
-      "locked": false
+      "sha256": "8a4c152f81320709add6ef563977d6b137f2f94ea776304718ab8d4c8f903611"
     },
     "entries/2022-11-the-missile-that-chose-wrong.md": {
-      "sha": "b87878f174944ecee184cce592977e1ac71e9e2d89660f2313039d53e4292a59",
-      "locked": false
+      "sha256": "23c79c2b49e5c3291bc8a22434d39639f243177c83d281014b2cd997c05f8d89"
     }
   }
 }

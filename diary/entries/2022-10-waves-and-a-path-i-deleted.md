@@ -3,7 +3,7 @@ title: "Waves, and a path I deleted"
 date: 2022-10-23
 summary: "A course project starts with a giant drop of files, and the first thing I do is throw away the script I just wrote."
 tags: ["project"]
-status: "draft"
+status: "published"
 period:
   from: 2022-10-23
   to: 2022-10-23
